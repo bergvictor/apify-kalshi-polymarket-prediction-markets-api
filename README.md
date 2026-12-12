@@ -1,5 +1,7 @@
 # Kalshi & Polymarket Unified Prediction Markets API (n8n / MCP)
 
+> **Try live Kalshi vs Polymarket odds free in your browser (zero signup):** https://vimplement-tools.pages.dev/prediction-markets/
+
 Fast, **zero-proxy** live prediction-market data API combining **Kalshi** and **Polymarket** into one normalized schema for **quant/arbitrage bots, financial newsrooms, n8n odds-movement alerts, and Claude / Cursor MCP forecasting agents** — priced at **`$0.004` per market (`$4/1k`)**.
 
 ## Why teams use this Actor
