@@ -1,0 +1,19 @@
+{
+  "actorSpecification": 1,
+  "name": "kalshi-polymarket-prediction-markets-api",
+  "title": "Kalshi & Polymarket Unified Prediction Markets API (n8n/MCP)",
+  "description": "Fast zero-proxy live prediction market odds, implied probabilities, bid/ask spreads, 24h volume & liquidity from both Kalshi and Polymarket in one normalized schema for quant trading, n8n alerts, and MCP AI agents at $4/1k markets.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 4096,
+  "defaultMemoryMbytes": 512,
+  "dockerfile": "../Dockerfile",
+  "dockerContextDir": "../",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}

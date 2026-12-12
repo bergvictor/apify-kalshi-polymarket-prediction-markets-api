@@ -1,0 +1,7 @@
+{
+  "exchanges": ["kalshi", "polymarket"],
+  "keywords": [],
+  "minVolume24hUsd": 0,
+  "maxMarketsPerExchange": 15,
+  "sortBy": "volume24h"
+}

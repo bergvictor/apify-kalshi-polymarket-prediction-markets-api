@@ -1,0 +1,59 @@
+{
+  "title": "Kalshi & Polymarket Prediction Markets Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "exchanges": {
+      "title": "Exchanges to query",
+      "type": "array",
+      "description": "Prediction market exchanges to include: 'kalshi', 'polymarket', or both.",
+      "editor": "stringList",
+      "default": ["kalshi", "polymarket"],
+      "prefill": ["kalshi", "polymarket"]
+    },
+    "keywords": {
+      "title": "Filter by keywords (optional)",
+      "type": "array",
+      "description": "Optional case-insensitive keywords to match against market title, subtitle, or category (e.g. ['fed', 'bitcoin', 'ai', 'election']). Leave empty for top live markets.",
+      "editor": "stringList",
+      "default": []
+    },
+    "categories": {
+      "title": "Filter by category (optional)",
+      "type": "array",
+      "description": "Optional category substrings (e.g. ['Economics', 'Politics', 'Science', 'Crypto']).",
+      "editor": "stringList",
+      "default": []
+    },
+    "minVolume24hUsd": {
+      "title": "Minimum 24h volume (USD)",
+      "type": "number",
+      "description": "Exclude thinly traded markets below this 24h volume threshold (0 = include all).",
+      "default": 0,
+      "minimum": 0
+    },
+    "minLiquidityUsd": {
+      "title": "Minimum liquidity / open interest (USD)",
+      "type": "number",
+      "description": "Exclude illiquid markets below this liquidity or open-interest threshold (0 = include all).",
+      "default": 0,
+      "minimum": 0
+    },
+    "maxMarketsPerExchange": {
+      "title": "Max markets per exchange",
+      "type": "integer",
+      "description": "Maximum matching markets returned per exchange (1-500).",
+      "default": 50,
+      "minimum": 1,
+      "maximum": 500
+    },
+    "sortBy": {
+      "title": "Sort output by",
+      "type": "string",
+      "description": "Order normalized markets by 24h volume, total volume, liquidity, or soonest close time.",
+      "editor": "select",
+      "enum": ["volume24h", "totalVolume", "liquidity", "closeTime"],
+      "default": "volume24h"
+    }
+  }
+}

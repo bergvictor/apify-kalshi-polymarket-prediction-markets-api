@@ -1,0 +1,19 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Kalshi & Polymarket Unified Markets Output",
+  "description": "Normalized live prediction markets across Kalshi and Polymarket with implied YES/NO probabilities, spreads, 24h volume, liquidity, and direct trade URLs.",
+  "properties": {
+    "markets": {
+      "type": "string",
+      "title": "Normalized prediction markets",
+      "description": "Dataset items with normalized Kalshi & Polymarket odds, volume, liquidity, and metadata.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Run summary",
+      "description": "OUTPUT summary with counts per exchange.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    }
+  }
+}

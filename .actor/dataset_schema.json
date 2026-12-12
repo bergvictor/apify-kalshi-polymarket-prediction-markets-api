@@ -1,0 +1,38 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Prediction Markets Live Odds Overview",
+      "transformation": {
+        "fields": [
+          "exchange",
+          "title",
+          "subtitle",
+          "yesPct",
+          "spreadCents",
+          "volume24hUsd",
+          "liquidityUsd",
+          "category",
+          "closeTime",
+          "url"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "exchange": { "label": "Exchange", "format": "text" },
+          "title": { "label": "Market Question", "format": "text" },
+          "subtitle": { "label": "Outcome / Option", "format": "text" },
+          "yesPct": { "label": "YES %", "format": "number" },
+          "spreadCents": { "label": "Spread (¢)", "format": "number" },
+          "volume24hUsd": { "label": "24h Vol ($)", "format": "number" },
+          "liquidityUsd": { "label": "Liquidity ($)", "format": "number" },
+          "category": { "label": "Category", "format": "text" },
+          "closeTime": { "label": "Closes", "format": "text" },
+          "url": { "label": "Market URL", "format": "link" }
+        }
+      }
+    }
+  }
+}
