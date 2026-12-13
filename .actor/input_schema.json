@@ -43,6 +43,7 @@
       "title": "Max markets per exchange",
       "type": "integer",
       "description": "Maximum matching markets returned per exchange (1-500).",
+      "prefill": 15,
       "default": 50,
       "minimum": 1,
       "maximum": 500
