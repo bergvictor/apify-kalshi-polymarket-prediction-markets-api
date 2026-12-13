@@ -1,5 +1,8 @@
 # Kalshi & Polymarket Unified Prediction Markets API (n8n / MCP)
 
+[![Watch 45s Live Demo on YouTube](https://img.youtube.com/vi/R-o-bjqZrkg/maxresdefault.jpg)](https://youtu.be/R-o-bjqZrkg)
+> **Watch the live walkthrough:** [Kalshi + Polymarket Live Odds API in 2.3s (Spreads, Volume & Liquidity | n8n + MCP Demo)](https://youtu.be/R-o-bjqZrkg)
+
 > **Try live Kalshi vs Polymarket odds free in your browser (zero signup):** https://vimplement-tools.pages.dev/prediction-markets/
 
 Fast, **zero-proxy** live prediction-market data API combining **Kalshi** and **Polymarket** into one normalized schema for **quant/arbitrage bots, financial newsrooms, n8n odds-movement alerts, and Claude / Cursor MCP forecasting agents** — priced at **`$0.004` per market (`$4/1k`)**.
