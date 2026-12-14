@@ -56,7 +56,7 @@ Fast, **zero-proxy** live prediction-market data API combining **Kalshi** and **
 - **`$0.001` Actor start fee**
 
 ## More Fast Zero-Proxy Actors & Free Browser Tools by vimplement
-- [10 Free Live Browser Checkers](https://vimplement-tools.pages.dev) — Zero-signup checkers for prediction markets, AI Search GEO, Podcast RSS, Email MX, Shopify, Brreg, SAM.gov, SEC Form D, ClinicalTrials & OpenFDA.
+- [14 Free Live Browser Tools](https://vimplement-tools.pages.dev) — Zero-signup checkers for prediction markets, AI Search GEO, Podcast RSS, Email MX, Shopify, Brreg, SAM.gov, EU TED, USASpending, SEC Form D, ClinicalTrials & OpenFDA.
 - [Podcast Host Email, RSS Feed & Episode Scraper](https://apify.com/vimplement/podcast-rss-host-email-episode-scraper) — Active podcast `<itunes:email>`, sponsor signals & transcripts (`$5/1k`).
 - [AI Search (GEO) & llms.txt Readiness Auditor](https://apify.com/vimplement/ai-search-geo-llms-txt-readiness-auditor) — Audit `GPTBot`/`ClaudeBot`, `/llms.txt` & Schema (`$5/1k`).
 - [Website Contact, Ad Pixel & Tech Stack Enricher](https://apify.com/vimplement/website-contact-pixel-tech-enricher) — B2B emails, phones, ad pixels & tech stack (`$5/1k`).
@@ -64,4 +64,6 @@ Fast, **zero-proxy** live prediction-market data API combining **Kalshi** and **
 - [Website & Docs to LLM Markdown RAG Crawler](https://apify.com/vimplement/website-to-llm-markdown-rag-crawler) — Clean `llms.txt` & sitemap RAG Markdown chunks (`$2/1k`).
 - [PDF to Markdown & Text Extractor](https://apify.com/vimplement/document-to-markdown) — OCR + clean document RAG chunks (`$4/1k`).
 - [Career Site & ATS Jobs Scraper API](https://apify.com/vimplement/career-site-jobs) — Direct ATS feeds across 19 platforms (`$2/1k`).
-- [Free n8n Workflows & Claude/Cursor MCP Toolkit](https://github.com/bergvictor/vimplement-mcp-toolkit) — Ready-to-import n8n workflows & MCP configs for all 14 zero-proxy Actors.
+- [15 Free n8n Workflows & MCP Toolkit](https://github.com/bergvictor/vimplement-mcp-toolkit) — Ready-to-import n8n workflows & Claude/Cursor MCP configs for all [16+ Zero-Proxy Apify APIs](https://apify.com/vimplement).
+
+> **Need a custom Slack/HubSpot/Clay daily alert pipeline?** Book a $299 flat 48h setup: https://www.vimplement.com/en/book?need=weekly-workflow&service=aiAutomation
