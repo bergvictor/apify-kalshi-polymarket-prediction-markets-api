@@ -7,8 +7,8 @@ Fast, **zero-proxy** live prediction-market data API combining **Kalshi** and **
 
 > **Try free & compare before you automate:**
 > - **Free Live Browser Checker (zero signup):** [Live Kalshi vs Polymarket Odds Comparator](https://vimplement-tools.pages.dev/prediction-markets/)
-> - **BOFU API Benchmarks:** [SEC EDGAR & Market Intelligence Suite](https://vimplement-tools.pages.dev/sec-edgar-api-alternative/) · [Compliance & RegTech API Suite](https://vimplement-tools.pages.dev/compliance-sanctions-regtech-api/)
-> - **Ecosystem & Setup:** [22 Free Tools](https://vimplement-tools.pages.dev) · [22 MIT n8n Workflows](https://vimplement-tools.pages.dev/n8n-templates/) · [22 Live APIs](https://apify.com/vimplement) · [Done-For-You 48h Pipeline Setup (`$299` flat)](https://vimplement-tools.pages.dev/dfy-setup/)
+> - **Technical Guide & API Benchmarks:** [Kalshi vs Polymarket Arbitrage & Spread Scanner Guide (Python)](https://vimplement-tools.pages.dev/guides/kalshi-polymarket-arbitrage-api-python/) · [SEC EDGAR & Market Intelligence Suite](https://vimplement-tools.pages.dev/sec-edgar-api-alternative/) · [Compliance & RegTech API Suite](https://vimplement-tools.pages.dev/compliance-sanctions-regtech-api/)
+> - **Ecosystem & Setup:** [22 Free Tools](https://vimplement-tools.pages.dev) · [22 MIT n8n Workflows](https://vimplement-tools.pages.dev/n8n-templates/) · [22 Live APIs](https://apify.com/vimplement) · [Async Done-For-You 48h Setup (`$299` flat)](https://vimplement-tools.pages.dev/dfy-setup/?preset=kalshi)
 
 ## Why Use This API vs `$200–$1,000/mo` Market Data Feeds
 
@@ -40,6 +40,7 @@ Add this to Claude Desktop, Claude Code, Cursor, VS Code, or Windsurf (or genera
 ```
 
 - **n8n Synchronous Endpoint:** `POST https://api.apify.com/v2/acts/vimplement~kalshi-polymarket-prediction-markets-api/run-sync-get-dataset-items`
+- **Optional Done-For-You 48h Async Odds-Alert Pipeline (`$299` flat):** [Request an async Slack, Discord, Telegram, or n8n spread & odds-movement alert setup](https://vimplement-tools.pages.dev/dfy-setup/?preset=kalshi) — `$0` retainer, no calls required.
 
 ## Why Teams Use This Actor
 - **Two Exchanges, One Normalized Schema** — Queries Kalshi's official Trade API (`api.elections.kalshi.com`) and Polymarket's official Gamma API (`gamma-api.polymarket.com`) concurrently over pure async HTTP with zero headless browsers and zero proxy burn.
@@ -92,8 +93,9 @@ Connect this Actor alongside all **22 Live APIs** in seconds:
 - **Official Global MCP Registry (`v1.22.0`):** [`io.github.bergvictor/vimplement-mcp-toolkit`](https://registry.modelcontextprotocol.io/v0/servers?search=vimplement) — live listing in the official Model Context Protocol Registry.
 - **Interactive MCP Config Generator:** [vimplement-tools.pages.dev/mcp-server/](https://vimplement-tools.pages.dev/mcp-server/) — 1-click copy configs for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, and n8n.
 - **22 Free MIT n8n Workflows:** [vimplement-tools.pages.dev/n8n-templates/](https://vimplement-tools.pages.dev/n8n-templates/) — 1-click copy or download ready-to-import JSON templates (also on [GitHub](https://github.com/bergvictor/vimplement-mcp-toolkit)).
+- **Python Technical Guide:** [Kalshi vs Polymarket Arbitrage & Spread Scanner Guide (Python 3.10+)](https://vimplement-tools.pages.dev/guides/kalshi-polymarket-arbitrage-api-python/) — cross-venue matching, spread math, and automated odds alerts.
 - **22 Free Live Browser Tools:** [vimplement-tools.pages.dev](https://vimplement-tools.pages.dev) — zero-signup browser checkers including our [Live Kalshi vs Polymarket Odds Viewer](https://vimplement-tools.pages.dev/prediction-markets/).
-- **Done-For-You 48h Pipeline Setup (`$299` flat):** [Book a custom Slack / Discord / Telegram / n8n odds-alert setup](https://vimplement-tools.pages.dev/dfy-setup/) — live in 48 hours, fixed price, no retainers.
+- **Optional Done-For-You 48h Async Pipeline Setup (`$299` flat):** [Request an async Slack / Discord / Telegram / n8n odds-alert setup](https://vimplement-tools.pages.dev/dfy-setup/?preset=kalshi) — delivered async in 48 hours, fixed price, no calls or retainers.
 
 ## More Fast Zero-Proxy APIs by vimplement (22 Live APIs)
 - [SEC Form 8-K Material Events, M&A & Cyber Breaches API](https://apify.com/vimplement/sec-form-8k-material-events-api) — Real-time Item 1.05 cyber breaches, CEO departures & M&A deals (`$6/1k`).
