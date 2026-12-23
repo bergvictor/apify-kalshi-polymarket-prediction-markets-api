@@ -3,7 +3,7 @@
 [![Watch 45s Live Demo on YouTube](https://img.youtube.com/vi/R-o-bjqZrkg/maxresdefault.jpg)](https://youtu.be/R-o-bjqZrkg)
 > **Watch the live walkthrough:** [Kalshi + Polymarket Live Odds API in 2.3s (Spreads, Volume & Liquidity | n8n + MCP Demo)](https://youtu.be/R-o-bjqZrkg)
 
-Fast, **zero-proxy** live prediction-market data API combining **Kalshi** and **Polymarket** into one normalized schema for **quant/arbitrage bots, financial newsrooms, n8n odds-movement alerts, and Claude / Cursor MCP forecasting agents** — priced at **`$4 / 1,000` markets** (`$0.004/market`, `$0/mo` minimum).
+Fast, **zero-proxy** live prediction-market data API combining **Kalshi** and **Polymarket** into one normalized schema for **quant/arbitrage bots, financial newsrooms, n8n odds-movement alerts, and Claude / Cursor MCP forecasting agents** — priced at **`$2.50 / 1,000` markets** (`$0.0025/market` on Free; down to **`$1.50 / 1,000`** on Gold — up to 40% off, `$0.00005` start, `$0/mo` minimum).
 
 > **Try free & compare before you automate:**
 > - **Free Live Browser Checker (zero signup):** [Live Kalshi vs Polymarket Odds Comparator](https://vimplement-tools.pages.dev/prediction-markets/)
@@ -14,7 +14,7 @@ Fast, **zero-proxy** live prediction-market data API combining **Kalshi** and **
 
 | Feature | This Actor (`vimplement`) | Paid Market Data Terminals | DIY Dual-Exchange Scripts |
 | --- | --- | --- | --- |
-| **Pricing** | **`$4 / 1,000` markets** (`$0.004/market`, `$0/mo`) | `$200 - $1,000+/mo` seat/API tier | Engineering & hosting time |
+| **Pricing** | **`$2.50 / 1,000` markets** (`$0.0025/market`; Gold **`$1.50/1k`**, `$0.00005` start, `$0/mo`) | `$200 - $1,000+/mo` seat/API tier | Engineering & hosting time |
 | **Exchanges Covered** | **Kalshi Trade API + Polymarket Gamma API** | Single-venue or custom add-on | Two incompatible API schemas |
 | **Proxies / API Keys** | **None required** | Paid key & rate-limit tiers | Manual auth, pagination & retries |
 | **Normalized Microstructure** | **`yesPrice`, `yesPct`, `yesBid`, `yesAsk`, `spreadCents`, `volume24hUsd`, `liquidityUsd`** | Varies by vendor | Manual price/tick normalization |
@@ -83,8 +83,17 @@ Add this to Claude Desktop, Claude Code, Cursor, VS Code, or Windsurf (or genera
 ```
 
 ## Fair Pay-Per-Event Pricing
-- **`$0.004` per normalized market** (`$4.00` per 1,000 markets — filtered-out markets are free)
-- **`$0.001` Actor start fee**
+- **Actor start (`apify-actor-start`):** `$0.00005` per run (per GB memory, min 1 event)
+- **Per normalized market (`market-extracted`):** filtered-out markets are free, with automatic Apify tier discounts up to **40% off**
+
+| Apify Plan Tier | Per Market (`market-extracted`) | Per 1,000 Markets | Volume Discount |
+| --- | --- | --- | --- |
+| **FREE** | `$0.0025` | **`$2.50`** | Standard |
+| **BRONZE** | `$0.0021` | **`$2.10`** | 16% off |
+| **SILVER** | `$0.00175` | **`$1.75`** | 30% off |
+| **GOLD / PLATINUM / DIAMOND** | `$0.0015` | **`$1.50`** | **40% off** |
+
+> **Cost example:** Pulling `1,000` live normalized Kalshi & Polymarket markets costs **`$2.50`** on Free (or **`$1.50`** on Gold) + `$0.00005` start — vs `$200–$1,000+/mo` market data feeds.
 
 ## Official Global MCP Registry & Interactive Setup Hubs
 
@@ -98,11 +107,11 @@ Connect this Actor alongside all **22 Live APIs** in seconds:
 - **Optional Done-For-You 48h Async Pipeline Setup (`$299` flat):** [Request an async Slack / Discord / Telegram / n8n odds-alert setup](https://vimplement-tools.pages.dev/dfy-setup/?preset=kalshi) — delivered async in 48 hours, fixed price, no calls or retainers.
 
 ## More Fast Zero-Proxy APIs by vimplement (22 Live APIs)
-- [SEC Form 8-K Material Events, M&A & Cyber Breaches API](https://apify.com/vimplement/sec-form-8k-material-events-api) — Real-time Item 1.05 cyber breaches, CEO departures & M&A deals (`$6/1k`).
-- [CISA KEV & NIST NVD CVE 2.0 Threat Intelligence API](https://apify.com/vimplement/cisa-kev-nvd-cve-vulnerabilities-api) — Actively exploited zero-days, ransomware flags & KEV cross-enrichment (`$4/1k`).
-- [Podcast Host Email, RSS Feed & Episode Scraper](https://apify.com/vimplement/podcast-rss-host-email-episode-scraper) — Active podcast `<itunes:email>`, sponsor signals & transcripts (`$5/1k`).
-- [AI Search (GEO) & llms.txt Readiness Auditor](https://apify.com/vimplement/ai-search-geo-llms-txt-readiness-auditor) — Audit `GPTBot`/`ClaudeBot`, `/llms.txt` & Schema (`$5/1k`).
-- [Website Contact, Ad Pixel & Tech Stack Enricher](https://apify.com/vimplement/website-contact-pixel-tech-enricher) — B2B emails, phones, ad pixels & tech stack (`$5/1k`).
-- [B2B Email Verifier: MX, SPF, DMARC & Provider Check](https://apify.com/vimplement/b2b-email-mx-smtp-deliverability-verifier) — Live DoH MX/SPF/DMARC & gateway detection (`$3/1k`).
+- [SEC Form 8-K Material Events, M&A & Cyber Breaches API](https://apify.com/vimplement/sec-form-8k-material-events-api) — Real-time Item 1.05 cyber breaches, CEO departures & M&A deals (`$3/1k`).
+- [CISA KEV & NIST NVD CVE 2.0 Threat Intelligence API](https://apify.com/vimplement/cisa-kev-nvd-cve-vulnerabilities-api) — Actively exploited zero-days, ransomware flags & KEV cross-enrichment (`$2/1k`).
+- [Podcast Host Email, RSS Feed & Episode Scraper](https://apify.com/vimplement/podcast-rss-host-email-episode-scraper) — Active podcast `<itunes:email>`, sponsor signals & transcripts (`$2/1k`).
+- [AI Search (GEO) & llms.txt Readiness Auditor](https://apify.com/vimplement/ai-search-geo-llms-txt-readiness-auditor) — Audit `GPTBot`/`ClaudeBot`, `/llms.txt` & Schema (`$2/1k`).
+- [Website Contact, Ad Pixel & Tech Stack Enricher](https://apify.com/vimplement/website-contact-pixel-tech-enricher) — B2B emails, phones, ad pixels & tech stack (`$2/1k`).
+- [B2B Email Verifier: MX, SPF, DMARC & Provider Check](https://apify.com/vimplement/b2b-email-mx-smtp-deliverability-verifier) — Live DoH MX/SPF/DMARC & gateway detection (`$1.50/1k`).
 - [Website & Docs to LLM Markdown RAG Crawler](https://apify.com/vimplement/website-to-llm-markdown-rag-crawler) — Clean `llms.txt` & sitemap RAG Markdown chunks (`$2/1k`).
 - [Browse all 22 Live Zero-Proxy Apify APIs](https://apify.com/vimplement) — Prediction markets, SEC Form 8-K/13F/4/D, CISA KEV/NVD CVE, Federal Register, USASpending, SAM.gov, OpenFDA, EU TED, ClinicalTrials, jobs & B2B lead gen.
