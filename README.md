@@ -7,8 +7,9 @@ Fast, **zero-proxy** live prediction-market data API combining **Kalshi** and **
 
 > **Try free & compare before you automate:**
 > - **Free Live Browser Checker (zero signup):** [Live Kalshi vs Polymarket Odds Comparator](https://vimplement-tools.pages.dev/prediction-markets/)
+> - **Zero-Auth Remote MCP & x402 USDC:** [15-Tool Remote MCP (`0` API keys)](https://vimplement-tools.pages.dev/mcp-server/) · [x402 Base Mainnet USDC API (`$0.005/call`)](https://vimplement-tools.pages.dev/x402/) · [OpenAPI Spec](https://vimplement-tools.pages.dev/api/x402/openapi.json)
 > - **Technical Guide & API Benchmarks:** [Kalshi vs Polymarket Arbitrage & Spread Scanner Guide (Python)](https://vimplement-tools.pages.dev/guides/kalshi-polymarket-arbitrage-api-python/) · [SEC EDGAR & Market Intelligence Suite](https://vimplement-tools.pages.dev/sec-edgar-api-alternative/) · [Compliance & RegTech API Suite](https://vimplement-tools.pages.dev/compliance-sanctions-regtech-api/)
-> - **Ecosystem & Setup:** [22 Free Tools](https://vimplement-tools.pages.dev) · [22 MIT n8n Workflows](https://vimplement-tools.pages.dev/n8n-templates/) · [22 Live APIs](https://apify.com/vimplement) · [Async Done-For-You 48h Setup (`$299` flat)](https://vimplement-tools.pages.dev/dfy-setup/?preset=kalshi)
+> - **Ecosystem & Done-For-You Builds:** [22 Free Tools](https://vimplement-tools.pages.dev) · [22 MIT n8n Workflows](https://vimplement-tools.pages.dev/n8n-templates/) · [22 Live APIs](https://apify.com/vimplement) · [Done-For-You 48h Automation Packages (`$499–$1,499`)](https://vimplement-tools.pages.dev/automation-packages/)
 
 ## Why Use This API vs `$200–$1,000/mo` Market Data Feeds
 
@@ -40,7 +41,15 @@ Add this to Claude Desktop, Claude Code, Cursor, VS Code, or Windsurf (or genera
 ```
 
 - **n8n Synchronous Endpoint:** `POST https://api.apify.com/v2/acts/vimplement~kalshi-polymarket-prediction-markets-api/run-sync-get-dataset-items`
-- **Optional Done-For-You 48h Async Odds-Alert Pipeline (`$299` flat):** [Request an async Slack, Discord, Telegram, or n8n spread & odds-movement alert setup](https://vimplement-tools.pages.dev/dfy-setup/?preset=kalshi) — `$0` retainer, no calls required.
+- **Zero-Auth Remote MCP (`0` API keys):** Prefer instant access without an Apify token? Connect directly to [`https://vimplement-tools.pages.dev/api/mcp`](https://vimplement-tools.pages.dev/api/mcp) (`prediction_markets_odds` + 14 other live tools).
+
+## Zero-Friction Access: Remote MCP, x402 USDC & Done-For-You Automation
+
+Pick the integration layer that fits your workflow — from zero-auth agent previews to production pipelines:
+
+- **Glama-Healthy Zero-Auth Remote MCP (`15` live tools, `0` API keys):** Connect Claude Desktop, Claude Code, Cursor, VS Code, or Windsurf straight to **[`https://vimplement-tools.pages.dev/api/mcp`](https://vimplement-tools.pages.dev/api/mcp)** (Streamable HTTP) to call **`prediction_markets_odds`** alongside 14 live financial, regulatory, and e-commerce tools with zero signup. Generate ready-to-paste client configs at **[vimplement-tools.pages.dev/mcp-server/](https://vimplement-tools.pages.dev/mcp-server/)**.
+- **`x402` Base Mainnet USDC Pay-Per-Call (`$0.005–$0.01`, zero signup):** Autonomous AI agents and scripts can hit **[`/api/x402/markets`](https://vimplement-tools.pages.dev/api/x402/markets)** directly for **`$0.005` USDC/call** (up to 60 live normalized Kalshi & Polymarket records per call — zero accounts, zero API keys). Browse all 15 x402 routes at **[vimplement-tools.pages.dev/x402/](https://vimplement-tools.pages.dev/x402/)** or load the machine-readable **[x402 OpenAPI spec](https://vimplement-tools.pages.dev/api/x402/openapi.json)**.
+- **Done-For-You 48-Hour n8n / Slack / CRM Automation Packages (`$499–$1,499`):** Want a production Kalshi/Polymarket spread scanner or odds-movement alert pipeline wired into n8n, Slack, Telegram, or your CRM with `onlyNew` deduplication and error alerts shipped in 48 hours? View fixed-price builds at **[vimplement-tools.pages.dev/automation-packages/](https://vimplement-tools.pages.dev/automation-packages/)** (`$0` retainer, full workflow ownership).
 
 ## Why Teams Use This Actor
 - **Two Exchanges, One Normalized Schema** — Queries Kalshi's official Trade API (`api.elections.kalshi.com`) and Polymarket's official Gamma API (`gamma-api.polymarket.com`) concurrently over pure async HTTP with zero headless browsers and zero proxy burn.
@@ -104,14 +113,16 @@ Connect this Actor alongside all **22 Live APIs** in seconds:
 - **22 Free MIT n8n Workflows:** [vimplement-tools.pages.dev/n8n-templates/](https://vimplement-tools.pages.dev/n8n-templates/) — 1-click copy or download ready-to-import JSON templates (also on [GitHub](https://github.com/bergvictor/vimplement-mcp-toolkit)).
 - **Python Technical Guide:** [Kalshi vs Polymarket Arbitrage & Spread Scanner Guide (Python 3.10+)](https://vimplement-tools.pages.dev/guides/kalshi-polymarket-arbitrage-api-python/) — cross-venue matching, spread math, and automated odds alerts.
 - **22 Free Live Browser Tools:** [vimplement-tools.pages.dev](https://vimplement-tools.pages.dev) — zero-signup browser checkers including our [Live Kalshi vs Polymarket Odds Viewer](https://vimplement-tools.pages.dev/prediction-markets/).
-- **Optional Done-For-You 48h Async Pipeline Setup (`$299` flat):** [Request an async Slack / Discord / Telegram / n8n odds-alert setup](https://vimplement-tools.pages.dev/dfy-setup/?preset=kalshi) — delivered async in 48 hours, fixed price, no calls or retainers.
+- **Done-For-You 48h Automation Packages (`$499–$1,499`):** [Fixed-price n8n, Slack & CRM automation builds](https://vimplement-tools.pages.dev/automation-packages/) — delivered async in 48 hours to 4 days with `onlyNew` dedup, error alerts, and full ownership (`$0` retainer).
 
 ## More Fast Zero-Proxy APIs by vimplement (22 Live APIs)
+- [SEC Form 4 Insider Buying & Selling API](https://apify.com/vimplement/sec-form-4-insider-trading-api) — Real-time CEO/CFO buys & sells, USD values & 10b5-1 flags (`$3.50/1k`).
 - [SEC Form 8-K Material Events, M&A & Cyber Breaches API](https://apify.com/vimplement/sec-form-8k-material-events-api) — Real-time Item 1.05 cyber breaches, CEO departures & M&A deals (`$3/1k`).
 - [CISA KEV & NIST NVD CVE 2.0 Threat Intelligence API](https://apify.com/vimplement/cisa-kev-nvd-cve-vulnerabilities-api) — Actively exploited zero-days, ransomware flags & KEV cross-enrichment (`$2/1k`).
+- [Shopify Store Product, Price, Discount & Stock Scraper](https://apify.com/vimplement/shopify-store-product-catalog-monitor) — Live Shopify prices, discount %, SKUs & stockouts (`$1/1k`).
 - [Podcast Host Email, RSS Feed & Episode Scraper](https://apify.com/vimplement/podcast-rss-host-email-episode-scraper) — Active podcast `<itunes:email>`, sponsor signals & transcripts (`$2/1k`).
 - [AI Search (GEO) & llms.txt Readiness Auditor](https://apify.com/vimplement/ai-search-geo-llms-txt-readiness-auditor) — Audit `GPTBot`/`ClaudeBot`, `/llms.txt` & Schema (`$2/1k`).
 - [Website Contact, Ad Pixel & Tech Stack Enricher](https://apify.com/vimplement/website-contact-pixel-tech-enricher) — B2B emails, phones, ad pixels & tech stack (`$2/1k`).
 - [B2B Email Verifier: MX, SPF, DMARC & Provider Check](https://apify.com/vimplement/b2b-email-mx-smtp-deliverability-verifier) — Live DoH MX/SPF/DMARC & gateway detection (`$1.50/1k`).
 - [Website & Docs to LLM Markdown RAG Crawler](https://apify.com/vimplement/website-to-llm-markdown-rag-crawler) — Clean `llms.txt` & sitemap RAG Markdown chunks (`$2/1k`).
-- [Browse all 22 Live Zero-Proxy Apify APIs](https://apify.com/vimplement) — Prediction markets, SEC Form 8-K/13F/4/D, CISA KEV/NVD CVE, Federal Register, USASpending, SAM.gov, OpenFDA, EU TED, ClinicalTrials, jobs & B2B lead gen.
+- [Browse all 22 Live Zero-Proxy Apify APIs](https://apify.com/vimplement) — Prediction markets, SEC Form 8-K/13F/4/D, CISA KEV/NVD CVE, Federal Register, USASpending, SAM.gov, OpenFDA, EU TED, ClinicalTrials, jobs & B2B lead gen (`$1–$4/1k`).
