@@ -1,5 +1,6 @@
 {
   "title": "Kalshi & Polymarket Prediction Markets Input",
+  "description": "Click Start to preview the top 10 live Kalshi & Polymarket prediction markets by 24h volume (5 per exchange, ~$0.025) — or filter by keywords, category, or liquidity.",
   "type": "object",
   "schemaVersion": 1,
   "properties": {
@@ -43,7 +44,7 @@
       "title": "Max markets per exchange",
       "type": "integer",
       "description": "Maximum matching markets returned per exchange (1-500).",
-      "prefill": 15,
+      "prefill": 5,
       "default": 50,
       "minimum": 1,
       "maximum": 500
